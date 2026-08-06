@@ -3,6 +3,13 @@
 
 A modern, feature-rich Star Wars universe explorer built with Next.js 14, TypeScript, and Tailwind CSS. Browse through characters, planets, starships, vehicles, species, and films from the Star Wars API with a beautiful dark theme interface.
 
+# Production URL: 
+```bash
+
+https://tsx-mern-06-aug2026-nu.vercel.app/
+
+``` 
+
 
 ## 📋 Table of Contents
 
@@ -12,6 +19,7 @@ A modern, feature-rich Star Wars universe explorer built with Next.js 14, TypeSc
 - [🚀 Usage](#-usage)
 - [📁 Project Structure](#-project-structure)
 - [🎯 Features Breakdown](#-features-breakdown)
+- [👋 Contact ](#-contact)
 
 ## ✨ Features
 
@@ -37,7 +45,7 @@ A modern, feature-rich Star Wars universe explorer built with Next.js 14, TypeSc
 ## 🛠️ Tech Stack
 
 ### Frontend
-- **[Next.js 14](https://nextjs.org/)** - React framework with App Router
+- **[Next.js](https://nextjs.org/)** - React framework with App Router
 - **[TypeScript](https://www.typescriptlang.org/)** - Type safety and better developer experience
 - **[Tailwind CSS](https://tailwindcss.com/)** - Utility-first CSS framework
 - **[Axios](https://axios-http.com/)** - HTTP client for API requests
@@ -56,8 +64,8 @@ A modern, feature-rich Star Wars universe explorer built with Next.js 14, TypeSc
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/star-wars-explorer.git
-cd star-wars-explorer
+git clone https://github.com/Satyambhardwaj59/tsx-mern-06Aug2026
+cd tsx-mern-06Aug2026
 
 ```
 
@@ -134,3 +142,17 @@ star-wars-explorer/
 
 ```
 
+---
+
+# 📬 Contact
+
+If you have any questions, suggestions, or feedback, feel free to reach out.
+
+- **Name:** Satyam Kumar
+- **Email:** satyambhardwaj59@gmail.com
+- **GitHub:** https://github.com/Satyambhardwaj59
+- **LinkedIn:** https://www.linkedin.com/in/satyam-kumar-297a3b27b/
+
+You can also open an issue in this repository for bug reports or feature requests.
+
+--- 
